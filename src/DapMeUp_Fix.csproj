@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DapMeUp_Fix</AssemblyName>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>11.0</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <!-- Override on the command line if yours differ: -p:GameManaged=... -p:BepInExCore=... -->
+    <GameManaged>C:\Program Files (x86)\Steam\steamapps\common\PEAK\PEAK_Data\Managed</GameManaged>
+    <BepInExCore>$(APPDATA)\r2modmanPlus-local\PEAK\profiles\Default\BepInEx\core</BepInExCore>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(BepInExCore)\BepInEx.dll" Private="false" />
+    <Reference Include="$(BepInExCore)\0Harmony.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine*.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Photon*.dll" Private="false" />
+  </ItemGroup>
+</Project>
