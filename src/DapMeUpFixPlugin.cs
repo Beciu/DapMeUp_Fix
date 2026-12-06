@@ -11,7 +11,7 @@ using UnityEngine;
 using UnityEngine.Networking;
 
 [assembly: AssemblyTitle("DapMeUp_Fix")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.0.1.0")]
 
 namespace DapMeUpFix;
 
@@ -26,7 +26,7 @@ public class DapMeUpFixPlugin : BaseUnityPlugin
 {
 	public const string Id = "beciu.dapmeup.fix";
 	public const string Name = "DapMeUp_Fix";
-	public const string Version = "1.0.0";
+	public const string Version = "1.0.1";
 	public const string DapMeUpId = "com.dharsi.dapmeup";
 
 	internal static ManualLogSource Log;

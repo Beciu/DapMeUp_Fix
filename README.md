@@ -35,7 +35,7 @@ Tested on PEAK with BepInExPack_PEAK 5.4.75301 and DapMeUp 1.0.1, in multiplayer
 `BepInEx\LogOutput.log` should contain:
 
 ```
-DapMeUp_Fix 1.0.0 loaded: removed 2 DapMeUp patch(es), 7 sound(s), DapMeUp 1.0.1
+DapMeUp_Fix 1.0.1 loaded: removed 2 DapMeUp patch(es), 7 sound(s), DapMeUp 1.0.1
 ```
 
 ## Repository layout

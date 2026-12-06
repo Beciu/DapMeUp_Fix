@@ -1,7 +1,7 @@
 {
   "name": "DapMeUp_Fix",
-  "version_number": "1.0.0",
-  "website_url": "",
+  "version_number": "1.0.1",
+  "website_url": "https://github.com/Beciu/DapMeUp_Fix",
   "description": "Fixes DapMeUp's dap sounds stopping partway through a run.",
   "dependencies": [
     "BepInEx-BepInExPack_PEAK-5.4.2403",

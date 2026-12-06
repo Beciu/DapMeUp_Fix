@@ -28,7 +28,9 @@ Players with and without it can play together.
 `BepInEx\LogOutput.log` in your profile should contain a line like:
 
 ```
-DapMeUp_Fix 1.0.0 loaded: removed 2 DapMeUp patch(es), 7 sound(s), DapMeUp 1.0.1
+DapMeUp_Fix 1.0.1 loaded: removed 2 DapMeUp patch(es), 7 sound(s), DapMeUp 1.0.1
 ```
 
 `Dap failed:` should never show up.
+
+Source code: https://github.com/Beciu/DapMeUp_Fix
